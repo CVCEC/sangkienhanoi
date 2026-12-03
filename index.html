@@ -39,6 +39,12 @@ h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;font-weight:800;letter-spaci
 .kpis .card{padding:20px}.kpis p{margin:8px 0 0;font-size:15px;color:var(--mut)}
 figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 .photo{width:100%;height:auto;object-fit:contain;border-radius:14px;display:block;background:#f3efe9}
+.cvbox{display:flex;gap:36px;align-items:center}.cvlogo{width:150px;height:auto;flex:none;background:#fff;border-radius:18px;padding:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:600;font-size:15px;color:var(--red-d)}
+.sub{margin:56px 0 8px;font-size:24px;font-weight:800}.subp{margin:0 0 20px;color:var(--mut);font-size:17px}
+.vrow{display:flex;gap:28px;align-items:center}.vrow video{width:100%;max-width:300px;border-radius:14px;background:#000;display:block;flex:none}
+.pgrid.three{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.cvbox,.vrow{flex-direction:column;align-items:flex-start}.pgrid.three{grid-template-columns:1fr}}
 .pgrid{display:grid;gap:20px;grid-template-columns:1fr 1fr;align-items:start}.pgrid .wide{grid-column:1/-1}@media(max-width:640px){.pgrid{grid-template-columns:1fr}}
 .chart{width:100%;height:auto;display:block}
 .note{font-size:13px;color:var(--mut);margin:10px 0 0}
@@ -52,7 +58,7 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 
 <header class="nav"><div class="wrap">
 <a class="brand" href="#"><img src="assets/cvcec-logo.png" alt="Biểu trưng CVCEC"><div><b>Viet Youth Hà Nội</b><span>Đề xuất của Hội đồng Văn hóa và Giáo dục Canada – Việt Nam</span></div></a>
-<nav><a class="n" href="#viet-youth">Viet Youth</a><a class="n" href="#lo-trinh">Lộ trình</a><a class="n" href="#ghi-nhan">Ghi nhận</a><a class="n" href="#ket-qua">Kết quả</a><a class="btn btn-red" href="#lien-he" style="padding:9px 20px;font-size:15px">Liên hệ</a></nav>
+<nav><a class="n" href="#cvcec">Về CVCEC</a><a class="n" href="#viet-youth">Viet Youth</a><a class="n" href="#lo-trinh">Lộ trình</a><a class="n" href="#ghi-nhan">Ghi nhận</a><a class="n" href="#ket-qua">Kết quả</a><a class="btn btn-red" href="#lien-he" style="padding:9px 20px;font-size:15px">Liên hệ</a></nav>
 </div></header>
 
 <main>
@@ -74,6 +80,17 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 </div>
 </section>
 
+<section id="cvcec" style="background:var(--red-l);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
+<div class="cvbox">
+<img src="assets/cvcec-logo.png" alt="Biểu trưng CVCEC" width="160" height="178" class="cvlogo">
+<div>
+<div class="eyebrow">Đơn vị đề xuất</div>
+<h2 style="margin:6px 0 0">Hội đồng Văn hóa và Giáo dục Canada – Việt Nam (CVCEC)</h2>
+<p style="margin:16px 0 0;max-width:760px;font-size:18px;color:var(--ink)">Tổ chức phi lợi nhuận liên bang đặt tại Toronto. Viet Youth là chương trình đồng hành cùng học sinh, thanh niên và phụ huynh Việt Nam ở Ontario. Từ năm 2016, đội ngũ cùng Educap, đơn vị tổ chức, phát triển học liệu cho các chương trình đưa người nước ngoài đến Việt Nam khám phá đất nước, ngôn ngữ và văn hóa.</p>
+<div class="chips"><span>Phi lợi nhuận liên bang</span><span>Toronto, Ontario</span><span>Từ năm 2016</span></div>
+<a class="btn btn-red" href="https://cvcec.org" target="_blank" rel="noopener" style="margin-top:22px">Về trang chủ CVCEC →</a>
+</div></div>
+</div></section>
 <section id="viet-youth" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
 <div class="eyebrow">Viet Youth đã làm gì</div>
 <h2>Các bạn trẻ cùng lứa, tình nguyện thật ở Toronto</h2>
@@ -81,6 +98,25 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 <figure class="wide"><img class="photo" src="assets/xin-chao-toronto.jpg" alt="Mười thành viên Viet Youth áo đỏ trước màn hình Xin chào Toronto 2026" width="1200" height="675" loading="lazy"><figcaption>Đội ngũ Viet Youth tại buổi gặp mặt “Xin chào Toronto 2026”</figcaption></figure>
 <figure><img class="photo" src="assets/festival-volunteers.jpg" alt="Hai tình nguyện viên Viet Youth áo đỏ trò chuyện với khách tại lễ hội" width="1100" height="828" loading="lazy"><figcaption>Đón khách và giới thiệu trà Việt</figcaption></figure>
 <figure><img class="photo" src="assets/gio-to-hung-vuong.jpg" alt="Các bạn trẻ áo cờ đỏ sao vàng bên tủ sách tiếng Việt" width="1100" height="780" loading="lazy"><figcaption>Ra mắt Viet Youth dịp Giỗ Tổ Hùng Vương cùng tủ sách tiếng Việt, 4/2026</figcaption></figure>
+</div>
+<h3 class="sub">Thượng cờ tại Tòa thị chính dịp Quốc Khánh</h3>
+<div class="vrow"><video controls preload="metadata" playsinline poster="assets/thuong-co-poster.jpg"><source src="assets/thuong-co-toa-thi-chinh.mp4" type="video/mp4"></video>
+<p class="subp" style="margin:0;max-width:420px">Các bạn Viet Youth cùng cộng đồng mang lá cờ Việt Nam đến lễ thượng cờ ở Tòa thị chính thành phố nhân ngày Quốc Khánh.</p></div>
+
+<h3 class="sub">Mời trà và cà phê Việt Nam cho khách mời, giới thiệu văn hóa Việt</h3>
+<p class="subp">Học sinh Viet Youth tự pha chế, phục vụ khách mời và đại biểu tại lễ hội cộng đồng, tháng 9/2026.</p>
+<div class="pgrid three">
+<figure><img class="photo" src="assets/le-tra-1.jpg" alt="Bốn bạn trẻ pha trà tại bàn lễ hội" loading="lazy"><figcaption>Pha chế và chuẩn bị đồ uống</figcaption></figure>
+<figure><img class="photo" src="assets/le-tra-khach.jpg" alt="Khách mời thưởng thức đồ uống tại gian hàng" loading="lazy"><figcaption>Khách mời thưởng thức trà, cà phê</figcaption></figure>
+<figure><img class="photo" src="assets/le-tra-chinh-khach.jpg" alt="Các bạn trẻ đón tiếp khách mời tại gian hàng" loading="lazy"><figcaption>Đón tiếp và giới thiệu đồ uống Việt</figcaption></figure>
+<figure class="wide"><img class="photo" src="assets/le-tra-doi.jpg" alt="Đội Viet Youth đứng quanh gian hàng trà Việt" loading="lazy"><figcaption>Đội Viet Youth bên gian hàng trà Việt</figcaption></figure>
+</div>
+
+<h3 class="sub">Cùng nhau trong các hoạt động cộng đồng</h3>
+<div class="pgrid">
+<figure><img class="photo" src="assets/le-phao-hoa.jpg" alt="Các bạn Viet Youth chụp ảnh buổi tối tại lễ hội" loading="lazy"><figcaption>Kết thúc một ngày lễ hội</figcaption></figure>
+<figure><img class="photo" src="assets/nhom-ao-do.jpg" alt="Nhóm Viet Youth áo đỏ cầm tấm áp phích" loading="lazy"><figcaption>Viet Youth trong buổi giao lưu cộng đồng</figcaption></figure>
+<figure class="wide"><img class="photo" src="assets/nhom-khach-moi.jpg" alt="Nhóm Viet Youth áo đỏ chụp cùng khách mời" loading="lazy"><figcaption>Nhóm Viet Youth cùng khách mời</figcaption></figure>
 </div>
 <div class="kpis" style="margin-top:36px">
 <div class="card" style="background:var(--bg)"><div class="kpi">300+</div><p>học sinh, thanh niên, phụ huynh được hướng dẫn</p></div>
@@ -186,11 +222,7 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 </div>
 </section>
 
-<section id="doi-ngu" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
-<div class="eyebrow">Về chúng tôi</div>
-<h2>Hội đồng Văn hóa và Giáo dục Canada – Việt Nam (CVCEC)</h2>
-<p style="margin:16px 0 0;max-width:760px;font-size:17px;color:var(--mut)">Tổ chức phi lợi nhuận liên bang đặt tại Toronto. Viet Youth là chương trình đồng hành cùng học sinh, thanh niên và phụ huynh Việt Nam ở Ontario. Từ năm 2016, đội ngũ cùng Educap, đơn vị tổ chức, phát triển học liệu cho các chương trình đưa người nước ngoài đến Việt Nam khám phá đất nước, ngôn ngữ và văn hóa.</p>
-</div></section>
+
 
 <section id="lien-he" class="wrap sec" style="text-align:center">
 <h2 style="margin:0 auto 14px;max-width:720px">Cùng thiết kế thí điểm với Sở và các trường</h2>

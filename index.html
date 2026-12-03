@@ -22,7 +22,7 @@ a{color:var(--red)}a:hover{color:var(--red-d)}
 h1,h2,h3{margin:0}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
 h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;font-weight:800;letter-spacing:-.01em;margin-top:10px}
-.sec{padding:80px 0}
+.sec{padding-top:80px;padding-bottom:80px}
 .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none}
 .btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d);color:#fff}
 .btn-out{border:2px solid var(--red);color:var(--red)}.btn-out:hover{background:var(--red-l);color:var(--red-d)}
@@ -39,6 +39,10 @@ h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;font-weight:800;letter-spaci
 .kpis .card{padding:20px}.kpis p{margin:8px 0 0;font-size:15px;color:var(--mut)}
 figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 .photo{width:100%;height:auto;object-fit:contain;border-radius:14px;display:block;background:#f3efe9}
+.why{display:grid;gap:20px;grid-template-columns:repeat(3,1fr);margin-top:32px}.why .num{width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.why p{margin:8px 0 0;color:var(--mut);font-size:16px}
+.bn{margin-top:32px}.bn-t{font-weight:700;font-size:16px}.chips .on{background:var(--red);color:#fff;border-color:var(--red)}.chips .off{background:#f1eeea;color:#77767c;border-color:var(--line);font-weight:500}
+.legend{margin-top:12px;font-size:14px;color:var(--mut)}.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin:0 6px 0 14px;vertical-align:-1px}.legend i:first-child{margin-left:0}.legend i.on{background:var(--red)}.legend i.off{background:#cfcbc5}
+@media(max-width:800px){.why{grid-template-columns:1fr}}
 .cvbox{display:flex;gap:36px;align-items:center}.cvlogo{width:150px;height:auto;flex:none;background:#fff;border-radius:18px;padding:14px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:600;font-size:15px;color:var(--red-d)}
 .sub{margin:56px 0 8px;font-size:24px;font-weight:800}.subp{margin:0 0 20px;color:var(--mut);font-size:17px}
@@ -59,7 +63,7 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 
 <header class="nav"><div class="wrap">
 <a class="brand" href="#"><img src="assets/cvcec-logo.png" alt="Biểu trưng CVCEC"><div><b>Viet Youth Hà Nội</b><span>Đề xuất của Hội đồng Văn hóa và Giáo dục Canada – Việt Nam</span></div></a>
-<nav><a class="n" href="#cvcec">Về CVCEC</a><a class="n" href="#viet-youth">Viet Youth</a><a class="n" href="#lo-trinh">Lộ trình</a><a class="n" href="#ghi-nhan">Ghi nhận</a><a class="n" href="#ket-qua">Kết quả</a><a class="btn btn-red" href="#lien-he" style="padding:9px 20px;font-size:15px">Liên hệ</a></nav>
+<nav><a class="n" href="#vi-sao">Vì sao</a><a class="n" href="#lo-trinh">Làm thế nào</a><a class="n" href="#ket-qua">Kết quả</a><a class="n" href="#cvcec">Về CVCEC</a><a class="btn btn-red" href="#lien-he">Liên hệ</a></nav>
 </div></header>
 
 <main>
@@ -80,56 +84,28 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 <div class="card"><div class="kpi">HK2</div><p>Năm học 2026–2027</p></div>
 </div>
 </section>
-
-<section id="cvcec" style="background:var(--red-l);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
-<div class="cvbox">
-<img src="assets/cvcec-logo.png" alt="Biểu trưng CVCEC" width="160" height="178" class="cvlogo">
-<div>
-<div class="eyebrow">Đơn vị đề xuất</div>
-<h2 style="margin:6px 0 0">Hội đồng Văn hóa và Giáo dục Canada – Việt Nam (CVCEC)</h2>
-<p style="margin:16px 0 0;max-width:760px;font-size:18px;color:var(--ink)">Tổ chức phi lợi nhuận liên bang đặt tại Toronto. Viet Youth là chương trình đồng hành cùng học sinh, thanh niên và phụ huynh Việt Nam ở Ontario. Từ năm 2016, đội ngũ cùng Educap, đơn vị tổ chức, phát triển học liệu cho các chương trình đưa người nước ngoài đến Việt Nam khám phá đất nước, ngôn ngữ và văn hóa.</p>
-<div class="chips"><span>Phi lợi nhuận liên bang</span><span>Toronto, Ontario</span><span>Từ năm 2016</span></div>
-<a class="btn btn-red" href="https://cvcec.org" target="_blank" rel="noopener" style="margin-top:22px">Về trang chủ CVCEC →</a>
-</div></div>
+<section id="vi-sao" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
+<div class="eyebrow">1 · Vì sao</div>
+<h2>Vì sao Hà Nội nên thí điểm sáng kiến này?</h2>
+<div class="why">
+<div class="card" style="background:var(--bg)"><div class="num">1</div><h3 style="font-size:19px">Thành phố đã chỉ rõ việc cần làm</h3>
+<p>Đầu năm 2026, Hà Nội xác định 5 điểm nghẽn cần tập trung giải quyết. Danh mục 30 bài toán lớn giai đoạn 2026–2030 cũng có nhóm “an ninh, an sinh và phát triển bền vững”.</p></div>
+<div class="card" style="background:var(--bg)"><div class="num">2</div><h3 style="font-size:19px">Kết quả phụ thuộc vào người dân</h3>
+<p>Trật tự đô thị, môi trường, an toàn thực phẩm chỉ bền khi thói quen thay đổi. Chúng tôi cho rằng học sinh là nhóm có thể bắt đầu từ chính trường và khu phố của mình.</p></div>
+<div class="card" style="background:var(--bg)"><div class="num">3</div><h3 style="font-size:19px">Làm nhỏ, đo được, rủi ro thấp</h3>
+<p>2–3 trường, một học kỳ, nghiệm thu trước nghỉ hè. Sở quyết định có mở rộng hay không dựa trên kết quả, không cam kết trước.</p></div>
+</div>
+<div class="bn">
+<div class="bn-t">5 điểm nghẽn và mức gắn với dự án học sinh</div>
+<div class="chips" style="margin-top:12px">
+<span class="on">Trật tự đô thị</span><span class="on">Ô nhiễm môi trường</span><span class="on">An toàn thực phẩm</span><span class="off">Ùn tắc giao thông</span><span class="off">Úng ngập</span>
+</div>
+<div class="legend"><i class="on"></i> Gắn trực tiếp: học sinh làm dự án truyền thông, khảo sát, hành động nhỏ <i class="off"></i> Gián tiếp</div>
+</div>
+<p class="note">Nguồn: <a href="https://www.vietnamplus.vn/72-nam-giai-phong-thu-do-ha-noi-thao-go-5-diem-nghen-nang-chat-luong-song-post1140689.vnp" target="_blank" rel="noopener">VietnamPlus về 5 điểm nghẽn</a>; <a href="https://doanhnhan.baophapluat.vn/ha-noi-cong-bo-danh-muc-30-bai-toan-lon-cua-thanh-pho-giai-doan-2026-2030-52086d2c.html" target="_blank" rel="noopener">Báo Pháp luật về Quyết định 1193/QĐ-UBND</a>. Mức “gắn với dự án học sinh” là đề xuất của CVCEC, không phải phân loại của Thành phố.</p>
 </div></section>
-<section id="viet-youth" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
-<div class="eyebrow">Viet Youth đã làm gì</div>
-<h2>Các bạn trẻ cùng lứa, tình nguyện thật ở Toronto</h2>
-<div class="pgrid" style="margin-top:36px">
-<figure class="wide"><img class="photo" src="assets/xin-chao-toronto.jpg" alt="Mười thành viên Viet Youth áo đỏ trước màn hình Xin chào Toronto 2026" width="1200" height="675" loading="lazy"><figcaption>Đội ngũ Viet Youth tại buổi gặp mặt “Xin chào Toronto 2026”</figcaption></figure>
-<figure><img class="photo" src="assets/festival-volunteers.jpg" alt="Hai tình nguyện viên Viet Youth áo đỏ trò chuyện với khách tại lễ hội" width="1100" height="828" loading="lazy"><figcaption>Đón khách và giới thiệu trà Việt</figcaption></figure>
-<figure><img class="photo" src="assets/gio-to-hung-vuong.jpg" alt="Các bạn trẻ áo cờ đỏ sao vàng bên tủ sách tiếng Việt" width="1100" height="780" loading="lazy"><figcaption>Ra mắt Viet Youth dịp Giỗ Tổ Hùng Vương cùng tủ sách tiếng Việt, 4/2026</figcaption></figure>
-</div>
-<h3 class="sub">Giới trẻ Việt tại Toronto lan tỏa tình yêu đất nước</h3>
-<p class="subp">Bản tin “Canada Inside” về các bạn trẻ Viet Youth và lễ thượng cờ tại Tòa thị chính thành phố dịp Quốc Khánh.</p>
-<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/88yv2IruwGY" title="Giới trẻ Việt tại Toronto lan tỏa tình yêu đất nước | Canada Inside" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-<p class="note" style="margin-top:10px"><a href="https://www.youtube.com/watch?v=88yv2IruwGY" target="_blank" rel="noopener">Xem trên YouTube</a></p>
-
-<h3 class="sub">Mời trà và cà phê Việt Nam cho khách mời, giới thiệu văn hóa Việt</h3>
-<p class="subp">Học sinh Viet Youth tự pha chế, phục vụ khách mời và đại biểu tại lễ hội cộng đồng, tháng 9/2026.</p>
-<div class="pgrid three">
-<figure><img class="photo" src="assets/le-tra-1.jpg" alt="Bốn bạn trẻ pha trà tại bàn lễ hội" loading="lazy"><figcaption>Pha chế và chuẩn bị đồ uống</figcaption></figure>
-<figure><img class="photo" src="assets/le-tra-khach.jpg" alt="Khách mời thưởng thức đồ uống tại gian hàng" loading="lazy"><figcaption>Khách mời thưởng thức trà, cà phê</figcaption></figure>
-<figure><img class="photo" src="assets/le-tra-chinh-khach.jpg" alt="Các bạn trẻ đón tiếp khách mời tại gian hàng" loading="lazy"><figcaption>Đón tiếp và giới thiệu đồ uống Việt</figcaption></figure>
-<figure class="wide"><img class="photo" src="assets/le-tra-doi.jpg" alt="Đội Viet Youth đứng quanh gian hàng trà Việt" loading="lazy"><figcaption>Đội Viet Youth bên gian hàng trà Việt</figcaption></figure>
-</div>
-
-<h3 class="sub">Cùng nhau trong các hoạt động cộng đồng</h3>
-<div class="pgrid">
-<figure><img class="photo" src="assets/le-phao-hoa.jpg" alt="Các bạn Viet Youth chụp ảnh buổi tối tại lễ hội" loading="lazy"><figcaption>Kết thúc một ngày lễ hội</figcaption></figure>
-<figure><img class="photo" src="assets/nhom-ao-do.jpg" alt="Nhóm Viet Youth áo đỏ cầm tấm áp phích" loading="lazy"><figcaption>Viet Youth trong buổi giao lưu cộng đồng</figcaption></figure>
-<figure class="wide"><img class="photo" src="assets/nhom-khach-moi.jpg" alt="Nhóm Viet Youth áo đỏ chụp cùng khách mời" loading="lazy"><figcaption>Nhóm Viet Youth cùng khách mời</figcaption></figure>
-</div>
-<div class="kpis" style="margin-top:36px">
-<div class="card" style="background:var(--bg)"><div class="kpi">300+</div><p>học sinh, thanh niên, phụ huynh được hướng dẫn</p></div>
-<div class="card" style="background:var(--bg)"><div class="kpi">15+</div><p>thủ lĩnh thanh niên được tập huấn trực tiếp</p></div>
-<div class="card" style="background:var(--bg)"><div class="kpi">10+</div><p>đối tác là hội đồng trường và đại học</p></div>
-</div>
-<p class="note">Số liệu tính đến tháng 11/2026. Ảnh và video do CVCEC cung cấp, đã được sự đồng ý của phụ huynh và những người trong ảnh để đăng công khai.</p>
-</div></section>
-
 <section id="lo-trinh" class="wrap sec">
-<div class="eyebrow">Lộ trình</div>
+<div class="eyebrow">2 · Làm thế nào · Lộ trình</div>
 <h2>Gọn trong một học kỳ</h2>
 <svg class="chart" viewBox="0 0 640 270" role="img" aria-label="Biểu đồ lộ trình: chuẩn bị tháng 12 và tháng 1, khởi động tháng 2, thực hiện tháng 3 và tháng 4, nghiệm thu tháng 5" style="margin-top:28px;max-width:860px" font-family="Be Vietnam Pro, sans-serif">
 <g stroke="#E7E2DC" stroke-width="1"><line x1="150" y1="40" x2="150" y2="250"/><line x1="230" y1="40" x2="230" y2="250"/><line x1="310" y1="40" x2="310" y2="250"/><line x1="390" y1="40" x2="390" y2="250"/><line x1="470" y1="40" x2="470" y2="250"/><line x1="550" y1="40" x2="550" y2="250"/><line x1="630" y1="40" x2="630" y2="250"/></g>
@@ -148,9 +124,8 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 </div>
 <p class="note">Mốc thời gian là dự kiến, sẽ đối chiếu với khung năm học 2026–2027 của Thành phố. Lớp 12 tham gia ở mức nhẹ, tự nguyện.</p>
 </section>
-
 <section id="ghi-nhan" class="dark"><div class="wrap sec">
-<div class="eyebrow">Cách ghi nhận</div>
+<div class="eyebrow">2 · Làm thế nào · Ghi nhận</div>
 <h2>100 điểm, minh bạch</h2>
 <svg class="chart" viewBox="0 0 640 200" role="img" aria-label="Thang 100 điểm: thời lượng 30, chất lượng và tác động 30, vai trò và hợp tác 20, nhìn lại và hồ sơ 20. Mức Hoàn thành từ 60, Tốt từ 80, Xuất sắc từ 90" style="margin-top:28px;max-width:860px" font-family="Be Vietnam Pro, sans-serif">
 <rect x="20" y="20" width="180" height="70" fill="#F3B8B4"/><rect x="200" y="20" width="180" height="70" fill="#D9776F"/><rect x="380" y="20" width="120" height="70" fill="#B3261E"/><rect x="500" y="20" width="120" height="70" fill="#7F1A15"/>
@@ -175,9 +150,28 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 </div>
 </div>
 </div></section>
-
-<section id="ket-qua" class="wrap sec">
-<div class="eyebrow">Kết quả mong đợi</div>
+<section id="vai-tro" style="background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
+<div class="eyebrow">2 · Làm thế nào · Vai trò</div>
+<h2>Ai làm gì</h2>
+<div class="grid" style="margin-top:32px">
+<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">Sở Giáo dục và Đào tạo</h3><p style="margin:8px 0 0;color:var(--mut)">Chọn trường, cử đầu mối, chấp thuận kế hoạch, nhận báo cáo.</p></div>
+<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">Nhà trường</h3><p style="margin:8px 0 0;color:var(--mut)">Giáo viên phụ trách, xác nhận giờ và hồ sơ, bảo đảm an toàn.</p></div>
+<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">CVCEC và Viet Youth</h3><p style="margin:8px 0 0;color:var(--mut)">Khung chương trình, tập huấn, cố vấn trực tuyến theo nhóm, báo cáo.</p></div>
+<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">Giáo viên Ontario</h3><p style="margin:8px 0 0;color:var(--mut)">Trao đổi học thuật, học văn hóa Việt, chia sẻ lại tại học khu.</p></div>
+</div>
+</div></section>
+<section id="nguyen-tac" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
+<div class="eyebrow">2 · Làm thế nào · Nguyên tắc</div>
+<h2>Những điều chúng tôi giữ nhất quán</h2>
+<div class="grid" style="margin-top:32px">
+<div class="card"><h3 style="font-size:18px">Bảo vệ trẻ em</h3><p style="margin:8px 0 0;color:var(--mut)">Cố vấn làm việc theo nhóm, có giáo viên của trường; không nhắn tin riêng; phụ huynh đồng ý.</p></div>
+<div class="card"><h3 style="font-size:18px">Bảo vệ dữ liệu</h3><p style="margin:8px 0 0;color:var(--mut)">Chỉ thu thập thông tin cần thiết; ảnh chỉ công khai khi được đồng ý.</p></div>
+<div class="card"><h3 style="font-size:18px">Không phải tuyển sinh</h3><p style="margin:8px 0 0;color:var(--mut)">Không tuyển sinh, không môi giới du học; không thu phí học sinh, gia đình, nhà trường.</p></div>
+<div class="card"><h3 style="font-size:18px">Độc lập, minh bạch</h3><p style="margin:8px 0 0;color:var(--mut)">Giáo viên chia sẻ trải nghiệm của chính mình; công khai nội dung, đối tác, chi phí.</p></div>
+</div>
+</div></section>
+<section id="ket-qua" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap sec">
+<div class="eyebrow">3 · Làm được gì · Kết quả</div>
 <h2>Mục tiêu nghiệm thu trước nghỉ hè</h2>
 <div class="row2" style="margin-top:32px">
 <div>
@@ -200,32 +194,35 @@ figure{margin:0}figcaption{margin-top:8px;font-size:14px;color:var(--mut)}
 <div class="card"><div class="kpi">1</div><p>báo cáo nghiệm thu và khuyến nghị nhân rộng</p></div>
 </div>
 </div>
-</section>
-
-<section id="vai-tro" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
-<div class="eyebrow">Vai trò</div>
-<h2>Ai làm gì</h2>
-<div class="grid" style="margin-top:32px">
-<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">Sở Giáo dục và Đào tạo</h3><p style="margin:8px 0 0;color:var(--mut)">Chọn trường, cử đầu mối, chấp thuận kế hoạch, nhận báo cáo.</p></div>
-<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">Nhà trường</h3><p style="margin:8px 0 0;color:var(--mut)">Giáo viên phụ trách, xác nhận giờ và hồ sơ, bảo đảm an toàn.</p></div>
-<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">CVCEC và Viet Youth</h3><p style="margin:8px 0 0;color:var(--mut)">Khung chương trình, tập huấn, cố vấn trực tuyến theo nhóm, báo cáo.</p></div>
-<div class="card" style="background:var(--bg)"><h3 style="font-size:18px">Giáo viên Ontario</h3><p style="margin:8px 0 0;color:var(--mut)">Trao đổi học thuật, học văn hóa Việt, chia sẻ lại tại học khu.</p></div>
-</div>
 </div></section>
-
-<section id="nguyen-tac" class="wrap sec">
-<div class="eyebrow">Nguyên tắc</div>
-<h2>Những điều chúng tôi giữ nhất quán</h2>
-<div class="grid" style="margin-top:32px">
-<div class="card"><h3 style="font-size:18px">Bảo vệ trẻ em</h3><p style="margin:8px 0 0;color:var(--mut)">Cố vấn làm việc theo nhóm, có giáo viên của trường; không nhắn tin riêng; phụ huynh đồng ý.</p></div>
-<div class="card"><h3 style="font-size:18px">Bảo vệ dữ liệu</h3><p style="margin:8px 0 0;color:var(--mut)">Chỉ thu thập thông tin cần thiết; ảnh chỉ công khai khi được đồng ý.</p></div>
-<div class="card"><h3 style="font-size:18px">Không phải tuyển sinh</h3><p style="margin:8px 0 0;color:var(--mut)">Không tuyển sinh, không môi giới du học; không thu phí học sinh, gia đình, nhà trường.</p></div>
-<div class="card"><h3 style="font-size:18px">Độc lập, minh bạch</h3><p style="margin:8px 0 0;color:var(--mut)">Giáo viên chia sẻ trải nghiệm của chính mình; công khai nội dung, đối tác, chi phí.</p></div>
+<section id="viet-youth" class="wrap sec">
+<div class="eyebrow">3 · Làm được gì · Bằng chứng năng lực</div>
+<h2>Viet Youth đã làm việc này ở Toronto</h2>
+<div class="kpis" style="margin-top:28px">
+<div class="card"><div class="kpi">300+</div><p>học sinh, thanh niên, phụ huynh được hướng dẫn</p></div>
+<div class="card"><div class="kpi">15+</div><p>thủ lĩnh thanh niên được tập huấn trực tiếp</p></div>
+<div class="card"><div class="kpi">10+</div><p>đối tác là hội đồng trường và đại học</p></div>
 </div>
+<div class="pgrid three" style="margin-top:28px">
+<figure><img class="photo" src="assets/le-tra-khach.jpg" alt="Khách mời thưởng thức trà và cà phê Việt tại gian hàng của Viet Youth" loading="lazy"><figcaption>Phục vụ trà, cà phê Việt cho khách mời tại lễ hội, 9/2026</figcaption></figure>
+<figure><img class="photo" src="assets/nhom-ao-do.jpg" alt="Nhóm Viet Youth áo đỏ cầm tấm áp phích" loading="lazy"><figcaption>Viet Youth trong buổi giao lưu cộng đồng</figcaption></figure>
+<figure><img class="photo" src="assets/xin-chao-toronto.jpg" alt="Thành viên Viet Youth tại buổi gặp mặt Xin chào Toronto 2026" loading="lazy"><figcaption>Gặp mặt “Xin chào Toronto 2026”</figcaption></figure>
+</div>
+<h3 class="sub" style="margin-top:36px">Giới trẻ Việt tại Toronto lan tỏa tình yêu đất nước</h3>
+<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/88yv2IruwGY" title="Giới trẻ Việt tại Toronto lan tỏa tình yêu đất nước | Canada Inside" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<p class="note" style="margin-top:10px">Bản tin “Canada Inside” về Viet Youth và lễ thượng cờ tại Tòa thị chính dịp Quốc Khánh. <a href="https://www.youtube.com/watch?v=88yv2IruwGY" target="_blank" rel="noopener">Xem trên YouTube</a>. Số liệu tính đến tháng 11/2026. Ảnh và video do CVCEC cung cấp, đã được sự đồng ý của phụ huynh và những người trong ảnh để đăng công khai.</p>
 </section>
-
-
-
+<section id="cvcec" style="background:var(--red-l);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap sec">
+<div class="cvbox">
+<img src="assets/cvcec-logo.png" alt="Biểu trưng CVCEC" width="160" height="178" class="cvlogo">
+<div>
+<div class="eyebrow">Đơn vị đề xuất</div>
+<h2 style="margin:6px 0 0">Hội đồng Văn hóa và Giáo dục Canada – Việt Nam (CVCEC)</h2>
+<p style="margin:16px 0 0;max-width:760px;font-size:18px;color:var(--ink)">Tổ chức phi lợi nhuận liên bang đặt tại Toronto. Viet Youth là chương trình đồng hành cùng học sinh, thanh niên và phụ huynh Việt Nam ở Ontario. Từ năm 2016, đội ngũ cùng Educap, đơn vị tổ chức, phát triển học liệu cho các chương trình đưa người nước ngoài đến Việt Nam khám phá đất nước, ngôn ngữ và văn hóa.</p>
+<div class="chips"><span>Phi lợi nhuận liên bang</span><span>Toronto, Ontario</span><span>Từ năm 2016</span></div>
+<a class="btn btn-red" href="https://cvcec.org" target="_blank" rel="noopener" style="margin-top:22px">Về trang chủ CVCEC →</a>
+</div></div>
+</div></section>
 <section id="lien-he" class="wrap sec" style="text-align:center">
 <h2 style="margin:0 auto 14px;max-width:720px">Cùng thiết kế thí điểm với Sở và các trường</h2>
 <p style="margin:0 auto 28px;max-width:600px;font-size:18px;color:var(--mut)">Chúng tôi mong được lắng nghe nhu cầu của Sở Giáo dục và Đào tạo và các nhà trường để điều chỉnh chương trình.</p>
